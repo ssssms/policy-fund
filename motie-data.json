@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:42:55.893Z",
+  "updatedAt": "2026-12-04T20:38:21.520Z",
   "total": 5,
   "data": [
     {
@@ -45,16 +45,17 @@
     },
     {
       "pblancNm": "2026년도 산업통상협력개발지원(ODA) 하반기 사전타당성조사 2차 공고",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "2026년도 산업통상협력개발지원(ODA) 하반기 사전타당성조사 2차 공고",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "통상협력총괄과",
       "reqstBeginEndDe": "2026-11-23",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71439/view",
       "pblancId": "MOTIE_71439",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-714"
     },
     {
       "pblancNm": "산업단지 광역형 산학연협의체 지원계획 공고",
