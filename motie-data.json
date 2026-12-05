@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:38:21.520Z",
+  "updatedAt": "2026-12-05T07:13:56.099Z",
   "total": 5,
   "data": [
     {
@@ -59,16 +59,17 @@
     },
     {
       "pblancNm": "산업단지 광역형 산학연협의체 지원계획 공고",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "산업통상부 공고 제 2026 - 713 호 \n\n산업단지 광역형 산학연협의체 지원계획 공고 \n\n산업단지 간 자원과 역량 연계 강화 및 상호 협력 기반 구축을 통한 산업집적지의 경쟁력 강화를 위해 「 산업단지 광역형 산학연협의체 」 지원계획을 공고하오니 관심있는 기관의 많은 참여를 바랍니다 . \n\n2026 년 11 월 19 일 \n산업통상부장관",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "입지총괄과",
       "reqstBeginEndDe": "2026-11-19",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71436/view",
       "pblancId": "MOTIE_71436",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-713"
     }
   ]
 }
