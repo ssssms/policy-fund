@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T02:47:00.711Z",
-  "total": 7,
+  "updatedAt": "2026-12-10T22:19:17.560Z",
+  "total": 6,
   "data": [
     {
       "pblancNm": "해외자원개발 특별융자사업",
@@ -17,16 +17,17 @@
     },
     {
       "pblancNm": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "산업통상부 공고 제 2026-731 호 \n\n2026 년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고 \n( 응용 제품 AX R&D) \n\n2026 년도 지역거점 AX 혁신 기술개발 사업의 신규 지원대상 연구개발과제 를 다음과 같이 재 공고 하오니 수행하고자 하는 자는 신청하여 주시기 바랍니다 . \n\n2026 년 12 월 03 일 \n산업통상부 장관 \n대구디지털혁신진흥원 부설 지역거점 AX 혁신기술개발사업단 단장 직무대행",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "인공지능기계로봇과",
       "reqstBeginEndDe": "2026-12-03",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71457/view",
       "pblancId": "MOTIE_71457",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-731"
     },
     {
       "pblancNm": "2028년도 산업혁신인재성장지원사업(교육훈련) 신규 지원분야 수요조사 공고",
@@ -58,17 +59,16 @@
     },
     {
       "pblancNm": "2026년도 산업통상협력개발지원(ODA) 하반기 사전타당성조사 2차 공고",
-      "bsnsSumryCn": "2026년도 산업통상협력개발지원(ODA) 하반기 사전타당성조사 2차 공고",
+      "bsnsSumryCn": "",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "통상협력총괄과",
+      "excInsttNm": "",
       "reqstBeginEndDe": "2026-11-23",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71439/view",
       "pblancId": "MOTIE_71439",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie",
-      "pblancNo": "2026-714"
+      "_source": "motie"
     },
     {
       "pblancNm": "산업단지 광역형 산학연협의체 지원계획 공고",
@@ -78,19 +78,6 @@
       "reqstBeginEndDe": "2026-11-19",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71436/view",
       "pblancId": "MOTIE_71436",
-      "hashtags": "",
-      "pldirSportRealmLclasCodeNm": "",
-      "trgetNm": "",
-      "_source": "motie"
-    },
-    {
-      "pblancNm": "2027년도 소재·부품·장비 양산성능평가지원사업 총괄주관연구개발기관 모집 공고",
-      "bsnsSumryCn": "",
-      "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
-      "reqstBeginEndDe": "2026-11-09",
-      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71414/view",
-      "pblancId": "MOTIE_71414",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
