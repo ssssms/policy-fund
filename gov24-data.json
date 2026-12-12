@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T15:34:19.073Z",
-  "total": 297,
+  "updatedAt": "2026-12-12T14:59:26.741Z",
+  "total": 300,
   "data": [
     {
       "pblancNm": "귀어 창업 및 주택구입 지원(융자)",
@@ -2275,6 +2275,22 @@
       "_city": "거창군"
     },
     {
+      "pblancNm": "농업기계화 맞춤형 지원",
+      "bsnsSumryCn": "농업인에게 목록집에 실린 농기계를 지원, 한도액의 50% 보조",
+      "jrsdInsttNm": "경상남도 합천군",
+      "excInsttNm": "농업유통과",
+      "reqstBeginEndDe": "2026. 12 ~ 2027. 1",
+      "pblancUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000826&bnefType=all&svcId=548000000106",
+      "pblancId": "GOV24_548000000106",
+      "hashtags": "경상남도,합천군,농림축산어업,시군구",
+      "pldirSportRealmLclasCodeNm": "농림축산어업",
+      "trgetNm": "○ 관내 농업경영체로 등록한 농업인\r\n○ 곡물건조기, 농산물건조기, 저온저장고 등 고정형 장비와 비가림 시설의 경우 본인 소유의 토지(대지)를 보유한 자",
+      "_source": "gov24",
+      "_orgType": "시군구",
+      "_region": "경상남도",
+      "_city": "합천군"
+    },
+    {
       "pblancNm": "화성시 소상공인 특례보증 수수료 지원",
       "bsnsSumryCn": "소상공인이 특례보증 대출 이용 시 발생하는 특례보증 수수료(대출 금액의 1%) 1회 지원",
       "jrsdInsttNm": "경기도 화성시",
@@ -2413,6 +2429,22 @@
       "hashtags": "부산광역시,고용·창업,광역시도",
       "pldirSportRealmLclasCodeNm": "고용·창업",
       "trgetNm": "■ 소상공인 법률상담 지원\r\n ❍ 지원대상 : 부산시 소재의 소상공인\r\n ❍ 지원제외 대상 : 부산시 소상공인 자금지원 제외대상 업종\r\n   ※ 사업자등록 기준 업종 및 실제 사업 내용 유흥, 향락, 사치, 국민보건에 부정적인 업종 등\r\n\r\n■ 소상공인후속 법률지원\r\n ❍ 지원대상 : 법률상담 종료 후 적극적 법률 문제 해결 지원이 필요한 소상공인에 대한 후속 지원\r\n ❍ 지원절차 : 소상공인 자격 확인 후 심의위원회 의결에 따른 지원",
+      "_source": "gov24",
+      "_orgType": "광역시도",
+      "_region": "부산광역시",
+      "_city": ""
+    },
+    {
+      "pblancNm": "부산시 소상공인 에너지바우처 지급",
+      "bsnsSumryCn": "'26.8.31.이전 개업한 연매출 3억원 이하 소상공인에게 에너지바우처 20만원 지급",
+      "jrsdInsttNm": "부산광역시",
+      "excInsttNm": "중소상공인지원과",
+      "reqstBeginEndDe": "2026.09.28~2026.12.31",
+      "pblancUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191821&bnefType=all&svcId=626000000681",
+      "pblancId": "GOV24_626000000681",
+      "hashtags": "부산광역시,고용·창업,광역시도",
+      "pldirSportRealmLclasCodeNm": "고용·창업",
+      "trgetNm": "○ 2026년 8월 31일까지 사업자등록을 하고신청일 현재 영업 중이며 사업장 소재지가 부산인 연매출 3억원 이하 소상공인\r\n - 제한업종 : 공고문 참조(https://bsbsc.kr/posting/481)",
       "_source": "gov24",
       "_orgType": "광역시도",
       "_region": "부산광역시",
@@ -3965,6 +3997,22 @@
       "hashtags": "고용·창업,지방출자_출연기관",
       "pldirSportRealmLclasCodeNm": "고용·창업",
       "trgetNm": "○ 경영자문 대상 : 전남광주통합특별시(광산구, 동구, 서구, 남구, 북구) 소상공인(재단 보증이용업체, 보증신청중인 업체, 예비창업자)\r\n\r\n○ 경영컨설팅 대상 : 전남광주통합특별시(광산구, 동구, 서구, 남구, 북구) 소상공인(재단 보증이용업체, 보증신청중인 업체, 예비창업자)",
+      "_source": "gov24",
+      "_orgType": "지방출자_출연기관",
+      "_region": "",
+      "_city": ""
+    },
+    {
+      "pblancNm": "광주광역시 청년창업 특례보증 안내",
+      "bsnsSumryCn": "○보증지원 내용\r\n  -  본 건 기준 최대 5천만원 이내\r\n  -  1년간 3.0% 이자지원",
+      "jrsdInsttNm": "광주신용보증재단",
+      "excInsttNm": "서비스 관리부서",
+      "reqstBeginEndDe": "매년 3월 중 ~ 자금 소진 시까지",
+      "pblancUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128268&bnefType=all&svcId=O00072800005",
+      "pblancId": "GOV24_O00072800005",
+      "hashtags": "고용·창업,지방출자_출연기관",
+      "pldirSportRealmLclasCodeNm": "고용·창업",
+      "trgetNm": "○ 보증신청 접수일 현재 대표자가 만 39세 이하이고, 개인신용평점이 625점 이상이며 업력이 7년 이하인 소기업·소상공인",
       "_source": "gov24",
       "_orgType": "지방출자_출연기관",
       "_region": "",
