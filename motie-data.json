@@ -1,19 +1,20 @@
 {
-  "updatedAt": "2026-12-12T14:30:52.795Z",
+  "updatedAt": "2026-12-13T12:59:15.077Z",
   "total": 6,
   "data": [
     {
       "pblancNm": "해외자원개발 특별융자사업",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "2026 년도 해외자원개발 특별융자사업 ( 일반융자 포함 ) 집행계획 수정 \n\n해외자원개발사업법 제 11 조 및 동법 시행령 제 11 조 , 제 11 조의 3 의 규정에 따라 「 2026 년도 해외자원개발 특별융자사업 집행계획 수정 」 을 다음과 같이 공고합니다 .",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "자원안보정책과",
       "reqstBeginEndDe": "2026-12-10",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71461/view",
       "pblancId": "MOTIE_71461",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-734"
     },
     {
       "pblancNm": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
