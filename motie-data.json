@@ -1,5 +1,113 @@
 {
-  "updatedAt": "2026-12-23T05:42:32.296Z",
-  "total": 0,
-  "data": []
+  "updatedAt": "2026-12-23T13:30:55.112Z",
+  "total": 8,
+  "data": [
+    {
+      "pblancNm": "지역산업위기대응 맞춤형지원사업 인천 제물포구 수행기관 선정 공고",
+      "bsnsSumryCn": "",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "",
+      "reqstBeginEndDe": "2026-12-21",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71489/view",
+      "pblancId": "MOTIE_71489",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie"
+    },
+    {
+      "pblancNm": "2027년도 수출지원기반활용사업 참여기업 모집공고(산업(패키지)바우처)",
+      "bsnsSumryCn": "",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "",
+      "reqstBeginEndDe": "2026-12-21",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71488/view",
+      "pblancId": "MOTIE_71488",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie"
+    },
+    {
+      "pblancNm": "2027년도 수출지원기반활용사업 참여기업 모집공고(긴급대응바우처 1차)",
+      "bsnsSumryCn": "산업통상부 공고 제 2026-756 호 \n\n2027 년도 수출지원기반활용사업 참여기업 모집공고 \n( 산업통상부 소관 긴급대응바우처 1 차 ) \n\n중소 &middot; 중견기업의 통상 애로 해소 지원을 위한 「 산업통상부 긴급대응바우처 (1 차 ) 」 참여기업 모집 계획을 다음과 같이 공고합니다 . \n\n2026 년 12 월 21 일 \n산업통상부 장관",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "무역진흥과",
+      "reqstBeginEndDe": "2026-12-21",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71487/view",
+      "pblancId": "MOTIE_71487",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie",
+      "pblancNo": "2026-756"
+    },
+    {
+      "pblancNm": "2027년 1차 요소 수급 안정화 지원사업 공고",
+      "bsnsSumryCn": "산업통상부 공고 제 2026 &ndash; 764 호 \n\n2027 년 1 차 요소 수급 안정화 지원사업 공고 \n\n차량용 요소의 수입 다변화를 촉진하기 위한 「 2027 년 1 차 요소 수급 안정화 지원사업 」 을 \n아래와 같이 공고하오니 많은 참여 바랍 니다 . \n\n2026. 12. 18 \n산업통상부장관",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "화학산업과",
+      "reqstBeginEndDe": "2026-12-18",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71481/view",
+      "pblancId": "MOTIE_71481",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie",
+      "pblancNo": "2026-764"
+    },
+    {
+      "pblancNm": "2027년도 스케일업 기술사업화 프로그램 사업 2단계(R&amp;D지원) 선정 공고",
+      "bsnsSumryCn": "산업통상부 공고 제 2026-753 호 \n\n2027 년도 스케일업 기술사업화 프로그램 사업 2 단계 (R&D 지원 ) 선정 공고 \n\n2027 년 스케일업 기술사업화 프로그램 사업의 2 단계 지원계획을 다음과 같이 공고하오니 , 사업에 참여하고자 하는 기업 및 기관은 절차에 따라 신청하여 주시기 바랍니다 . \n\n2026 년 12 월 16 일 \n산업통상부 장관",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "산업기술시장과",
+      "reqstBeginEndDe": "2026-12-17",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71479/view",
+      "pblancId": "MOTIE_71479",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie",
+      "pblancNo": "2026-753"
+    },
+    {
+      "pblancNm": "해외자원개발 특별융자사업",
+      "bsnsSumryCn": "",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "",
+      "reqstBeginEndDe": "2026-12-10",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71461/view",
+      "pblancId": "MOTIE_71461",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie"
+    },
+    {
+      "pblancNm": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
+      "bsnsSumryCn": "",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "",
+      "reqstBeginEndDe": "2026-12-03",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71457/view",
+      "pblancId": "MOTIE_71457",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie"
+    },
+    {
+      "pblancNm": "2028년도 산업혁신인재성장지원사업(교육훈련) 신규 지원분야 수요조사 공고",
+      "bsnsSumryCn": "",
+      "jrsdInsttNm": "산업통상자원부",
+      "excInsttNm": "",
+      "reqstBeginEndDe": "2026-11-30",
+      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71450/view",
+      "pblancId": "MOTIE_71450",
+      "hashtags": "",
+      "pldirSportRealmLclasCodeNm": "",
+      "trgetNm": "",
+      "_source": "motie"
+    }
+  ]
 }
