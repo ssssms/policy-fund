@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:08:21.022Z",
-  "total": 7,
+  "updatedAt": "2026-12-29T06:49:39.421Z",
+  "total": 6,
   "data": [
     {
       "pblancNm": "2027년 수출지원기반활용사업 참여기업 모집공고(글로벌 수출스타)",
@@ -17,16 +17,17 @@
     },
     {
       "pblancNm": "지역산업위기대응 맞춤형지원사업 인천 제물포구 수행기관 선정 공고",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "산업통상부 공고 제 2026 &ndash; 769 호 \n\n지역산업위기대응 맞춤형 지원사업 \n인천광역시 제물포구 수행기관 선정공고 \n\n『 2026 년 지역산업위기대응 맞춤형 지원 』 인천광역시 제물포구 수행기관 신규 선정을 위하여 \n아래와 같이 공고합니다 . \n\n2026 년 12 월 21 일 \n산업통상부장관",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "지역경제진흥과",
       "reqstBeginEndDe": "2026-12-21",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71489/view",
       "pblancId": "MOTIE_71489",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-769"
     },
     {
       "pblancNm": "2027년도 수출지원기반활용사업 참여기업 모집공고(산업(패키지)바우처)",
@@ -58,17 +59,16 @@
     },
     {
       "pblancNm": "2027년 1차 요소 수급 안정화 지원사업 공고",
-      "bsnsSumryCn": "산업통상부 공고 제 2026 &ndash; 764 호 \n\n2027 년 1 차 요소 수급 안정화 지원사업 공고 \n\n차량용 요소의 수입 다변화를 촉진하기 위한 「 2027 년 1 차 요소 수급 안정화 지원사업 」 을 \n아래와 같이 공고하오니 많은 참여 바랍 니다 . \n\n2026. 12. 18 \n산업통상부장관",
+      "bsnsSumryCn": "",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "화학산업과",
+      "excInsttNm": "",
       "reqstBeginEndDe": "2026-12-18",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71481/view",
       "pblancId": "MOTIE_71481",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie",
-      "pblancNo": "2026-764"
+      "_source": "motie"
     },
     {
       "pblancNm": "2027년도 스케일업 기술사업화 프로그램 사업 2단계(R&amp;D지원) 선정 공고",
@@ -78,19 +78,6 @@
       "reqstBeginEndDe": "2026-12-17",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71479/view",
       "pblancId": "MOTIE_71479",
-      "hashtags": "",
-      "pldirSportRealmLclasCodeNm": "",
-      "trgetNm": "",
-      "_source": "motie"
-    },
-    {
-      "pblancNm": "해외자원개발 특별융자사업",
-      "bsnsSumryCn": "",
-      "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
-      "reqstBeginEndDe": "2026-12-10",
-      "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71461/view",
-      "pblancId": "MOTIE_71461",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
