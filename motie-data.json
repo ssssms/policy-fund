@@ -1,19 +1,20 @@
 {
-  "updatedAt": "2026-12-29T06:49:39.421Z",
+  "updatedAt": "2026-12-29T19:49:52.160Z",
   "total": 6,
   "data": [
     {
       "pblancNm": "2027년 수출지원기반활용사업 참여기업 모집공고(글로벌 수출스타)",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "산업통상부 공고 제 2026-782 호 \n2027 년 수출지원기반활용사업 참여기업 모집공고 \n( 산업통상부 글로벌 수출스타 ) \n\n글로벌 시장 진출을 희망하는 강소 &middot; 중견기업의 수출경쟁력을 강화하기 위한 「 글로벌 수출스타 」 사업 ( 수출스타 500 육성사업 內 사업 ) 참여기업 모집계획을 다음과 같이 공고합니다 . \n\n2026 년 12 월 28 일 \n산업통상부 장관",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "중견기업지원과",
       "reqstBeginEndDe": "2026-12-28",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71494/view",
       "pblancId": "MOTIE_71494",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-782"
     },
     {
       "pblancNm": "지역산업위기대응 맞춤형지원사업 인천 제물포구 수행기관 선정 공고",
@@ -45,17 +46,16 @@
     },
     {
       "pblancNm": "2027년도 수출지원기반활용사업 참여기업 모집공고(긴급대응바우처 1차)",
-      "bsnsSumryCn": "산업통상부 공고 제 2026-756 호 \n\n2027 년도 수출지원기반활용사업 참여기업 모집공고 \n( 산업통상부 소관 긴급대응바우처 1 차 ) \n\n중소 &middot; 중견기업의 통상 애로 해소 지원을 위한 「 산업통상부 긴급대응바우처 (1 차 ) 」 참여기업 모집 계획을 다음과 같이 공고합니다 . \n\n2026 년 12 월 21 일 \n산업통상부 장관",
+      "bsnsSumryCn": "",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "무역진흥과",
+      "excInsttNm": "",
       "reqstBeginEndDe": "2026-12-21",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71487/view",
       "pblancId": "MOTIE_71487",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie",
-      "pblancNo": "2026-756"
+      "_source": "motie"
     },
     {
       "pblancNm": "2027년 1차 요소 수급 안정화 지원사업 공고",
@@ -72,16 +72,17 @@
     },
     {
       "pblancNm": "2027년도 스케일업 기술사업화 프로그램 사업 2단계(R&amp;D지원) 선정 공고",
-      "bsnsSumryCn": "",
+      "bsnsSumryCn": "산업통상부 공고 제 2026-753 호 \n\n2027 년도 스케일업 기술사업화 프로그램 사업 2 단계 (R&D 지원 ) 선정 공고 \n\n2027 년 스케일업 기술사업화 프로그램 사업의 2 단계 지원계획을 다음과 같이 공고하오니 , 사업에 참여하고자 하는 기업 및 기관은 절차에 따라 신청하여 주시기 바랍니다 . \n\n2026 년 12 월 16 일 \n산업통상부 장관",
       "jrsdInsttNm": "산업통상자원부",
-      "excInsttNm": "",
+      "excInsttNm": "산업기술시장과",
       "reqstBeginEndDe": "2026-12-17",
       "pblancUrl": "https://www.motie.go.kr/kor/article/ATCLc01b2801b/71479/view",
       "pblancId": "MOTIE_71479",
       "hashtags": "",
       "pldirSportRealmLclasCodeNm": "",
       "trgetNm": "",
-      "_source": "motie"
+      "_source": "motie",
+      "pblancNo": "2026-753"
     }
   ]
 }
